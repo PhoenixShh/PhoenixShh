@@ -52,14 +52,14 @@ and the willingness to learn the fundamentals along the way.
 **Everyday tools**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github,git,vscode,figma,notion&theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github%2Cgit%2Cvscode%2Cfigma%2Cnotion&theme=dark">
   <img src="https://skillicons.dev/icons?i=github,git,vscode,figma,notion&theme=light" alt="GitHub, Git, VS Code, Figma and Notion" />
 </picture>
 
 **Currently learning**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,javascript,typescript&theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjavascript%2Ctypescript&theme=dark">
   <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript&theme=light" alt="HTML, CSS, JavaScript and TypeScript" />
 </picture>
 
