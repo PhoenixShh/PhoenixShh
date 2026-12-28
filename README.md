@@ -3,7 +3,7 @@
   │  PROFILE README · PhoenixShh                                                 │
   │  This file is what visitors see at the top of https://github.com/PhoenixShh  │
   │                                                                              │
-  │  ▸ Images live in /assets (banner-dark.png, banner-light.png, og-cover.png).│
+  │  ▸ Images live in /assets (banner-dark.png, banner-light.png, social-preview.png).│
   │  ▸ The Persian intro is the block with dir="rtl".                           │
   │  ▸ To add a social link, copy the Telegram badge line in "Let's connect"    │
   │    and change the label + URL.                                               │
