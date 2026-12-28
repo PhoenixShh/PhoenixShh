@@ -19,7 +19,7 @@
 
 ## 👋 About me
 
-سلام! Hi, I'm **PhoenixDev** — a *vibe coder*. I build things by describing them, then iterate until they actually work.
+Hi, I'm **PhoenixDev** — سلام! — a *vibe coder*. I build things by describing them, then iterate until they actually work.
 I'm not a classically trained engineer (yet). I'm proof that you can ship useful software with curiosity, clear prompts,
 and the willingness to learn the fundamentals along the way.
 
