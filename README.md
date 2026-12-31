@@ -34,7 +34,7 @@ Hi, I'm **PhoenixDev** — a *vibe coder* from **Tehran, Iran**. I build things 
 I'm not a classically trained engineer (yet) — I'm proof that you can ship useful software with curiosity, clear prompts,
 and the willingness to learn the fundamentals along the way.
 
-- 🔭 **Now** — building small web apps and automations together with AI pair-programmers
+- 🔭 **Now** — building **[TypeFixer](https://github.com/PhoenixShh/TypeFixer)** and small web apps with AI pair-programmers
 - 🌱 **Learning** — Git & GitHub, modern JavaScript, and enough computer science to know *why* things work
 - 🧭 **How I work** — *Idea → Prompt → Prototype → Polish → Ship → Learn in public*
 - 💬 **Happy to chat about** — getting started with vibe coding, prompt-to-product workflows, GitHub basics
@@ -70,6 +70,24 @@ and the willingness to learn the fundamentals along the way.
   <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript&theme=light" alt="HTML, CSS, JavaScript and TypeScript" />
 </picture>
 
+## 🚀 Featured project — TypeFixer
+
+<a href="https://github.com/PhoenixShh/TypeFixer">
+  <img src="https://raw.githubusercontent.com/PhoenixShh/TypeFixer/main/docs/site/social-preview.png" alt="TypeFixer — Persian/English text toolkit for Windows" width="100%" />
+</a>
+
+**TypeFixer** is a bilingual Persian/English Windows desktop toolkit: fix wrong keyboard-layout text, local OCR, QR codes, snippets, encrypted backups, optional end-to-end encrypted sync and AI with your own keys. Built with .NET 10 and WPF, with a local-first, no-telemetry design.
+
+[![Download](https://img.shields.io/badge/Download-latest%20release-ff7a18?style=flat-square&logo=github)](https://github.com/PhoenixShh/TypeFixer/releases/latest)
+[![Website](https://img.shields.io/badge/Website-GitHub%20Pages-2bb3a3?style=flat-square&logo=githubpages)](https://phoenixshh.github.io/TypeFixer/)
+[![Source](https://img.shields.io/badge/Source-MIT%20licensed-181717?style=flat-square&logo=github)](https://github.com/PhoenixShh/TypeFixer)
+
+<div dir="rtl" align="right">
+
+**TypeFixer** یک جعبه‌ابزار دوزبانهٔ فارسی/انگلیسی برای ویندوز است: اصلاح چیدمان صفحه‌کلید، OCR محلی، کد QR، متن‌های پرتکرار، پشتیبان‌گیری رمزگذاری‌شده، همگام‌سازی رمزگذاری‌شدهٔ اختیاری و هوش مصنوعی با کلید شخصی. ساخته‌شده با ‎.NET 10 و WPF، محلی و بدون تلمتری.
+
+</div>
+
 ## 📓 Learning log — building in public
 
 | Date | Milestone |
@@ -77,16 +95,18 @@ and the willingness to learn the fundamentals along the way.
 | 2026-06-03 | 🎂 Opened my GitHub account |
 | 2026-12-28 | 📝 Published this profile README and a first banner |
 | 2026-12-29 | 🎨 New phoenix logo & bilingual banner · profile polished · privacy settings tightened |
-| Next up | 🚀 Ship my first open-source project — follow along |
+| 2026-12-29 | 🚀 Published **TypeFixer 1.10.1** — my first public open-source project |
+| 2026-12-30 | 🌐 Launched the TypeFixer site on GitHub Pages and prepared the 1.11.0 release |
+| Next up | 🧪 Keep improving TypeFixer and ship a small web app |
 
 ## 🗺️ Roadmap — learning in public
 
 - [x] Create my GitHub profile
 - [x] Write a README people actually read
 - [x] Design a logo and banner set
-- [ ] Publish my first open-source project
+- [x] Publish my first open-source project — [TypeFixer](https://github.com/PhoenixShh/TypeFixer)
 - [ ] Ship a small web app from idea to production
-- [ ] Write my first tests — and make them pass
+- [x] Write my first tests — and make them pass (161 tests in TypeFixer)
 - [ ] Contribute to someone else's project
 
 ## 📈 GitHub streak
